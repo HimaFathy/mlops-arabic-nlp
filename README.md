@@ -2,7 +2,7 @@
 
 An end-to-end, open-source **MLOps system**: an Egyptian Arabic dialect classifier with tracked training, an API, and a drift monitor. Everything runs locally with free tools.
 
-Built as a hands-on ML engineering portfolio project by [Ebrahim Fathy](https://github.com/7IMA2006).
+Built as a hands-on ML engineering portfolio project by [Ebrahim Fathy](https://github.com/HimaFathy).
 
 ## What it does
 
